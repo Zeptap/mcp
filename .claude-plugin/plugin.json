@@ -1,6 +1,6 @@
 {
   "name": "zeptap",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Operate a real iPhone from Claude Code through the Zeptap Mac app's local MCP server. Requires the paid Zeptap app (first hour free).",
   "author": {
     "name": "Zeptap",
