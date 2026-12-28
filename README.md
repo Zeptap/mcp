@@ -20,6 +20,7 @@
   <img src="https://img.shields.io/badge/macOS-14%2B-555" alt="macOS 14 or later">
   <img src="https://img.shields.io/badge/first_hour-free-22C55E" alt="First hour free">
   <img src="https://img.shields.io/badge/this_repo-MIT-3B82F6" alt="This repo is MIT licensed">
+  <a href="https://www.tensorblock.co/mcp/servers/github-zeptap-mcp-b2990ede"><img src="https://mcp-index.tensorblock.co/v1/servers/github-zeptap-mcp-b2990ede/badge.svg" alt="Indexed on TensorBlock MCP Index" /></a>
 </p>
 
 ---
